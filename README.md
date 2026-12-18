@@ -1,5 +1,9 @@
 # Brian Desktop Pet
 
+<p align="center">
+  <img src="docs/preview.png" width="280" alt="Brian desktop pet" />
+</p>
+
 Desktop pet Brian (mèo mặc hoodie ngồi gõ phím) cho Windows, xây dựng bằng Electron + Three.js.
 Model 3D lấy từ `scene.glb` của bạn và được nhúng sẵn vào `brianModelData.js` nên chạy không cần file model rời.
 
@@ -62,6 +66,7 @@ Lưu ý:
 | `inputTracker.js` | Theo dõi bàn phím/chuột toàn cục bằng `uiohook-napi` |
 | `settings.html`, `settings.js` | Giao diện bảng chỉnh sửa kích thước/vị trí |
 | `build/icon.png` | Icon ứng dụng dùng khi đóng gói |
+| `docs/preview.png` | Ảnh xem trước trong README |
 | `dist/` | Kết quả build (không đưa lên Git) |
 
 ## Ghi chú khi đưa lên GitHub
