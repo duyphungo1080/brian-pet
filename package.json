@@ -1,0 +1,52 @@
+{
+  "name": "brian-desktop-pet",
+  "productName": "Brian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Brian desktop pet built with Electron, Three.js and uiohook-napi",
+  "author": "Brian",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "settings": "electron . --settings",
+    "dist": "electron-builder --win portable"
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "uiohook-napi": "1.5.5"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "^26.18.0"
+  },
+  "allowScripts": {
+    "electron@45.6.1": true,
+    "uiohook-napi@1.5.5": true
+  },
+  "build": {
+    "appId": "com.brian.desktoppet",
+    "productName": "Brian",
+    "directories": {
+      "output": "dist"
+    },
+    "asar": true,
+    "asarUnpack": [
+      "node_modules/uiohook-napi/**/*.node"
+    ],
+    "npmRebuild": false,
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "Brian-${version}-portable.exe"
+    }
+  }
+}

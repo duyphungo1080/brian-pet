@@ -1,0 +1,15 @@
+node_modules/
+dist/
+out/
+coverage/
+
+*.log
+npm-debug.log*
+.env
+.env.*
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+pet-capture.png
+settings-capture.png
